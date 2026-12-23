@@ -21,7 +21,7 @@ class Ganfanhoto: # por padrao é melhor o usar o nome da class em letra maiuscu
     #def mensagem(self):
     #    return f"{self.nome} é Gafanhoto(a) e tem {self.idade} anos de idade"
 
-    # todo o objeto tem um metodo str que é o enderço na memoria, ou seja o __str__
+    #todo o objeto tem um metodo str que é o endereco na memoria, ou seja o __str__
     def __str__(self): # dunder meter
         return f"{self.nome} é Gafanhoto(a) e tem {self.idade} anos de idade"
 
