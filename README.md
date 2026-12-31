@@ -44,3 +44,20 @@ Os guri de sapucaia:
 <img width="1337" height="744" alt="os guri" src="https://github.com/user-attachments/assets/1568bee2-2b6d-4a63-a0e0-a4eddf9abb8a" />
 
 [da uma moral para o gunabara]( https://gustavogunabara.github.io)
+
+
+
+
+
+
+
+
+tabela de exemplo:
+
+Num | Nome | Nota
+---|---|---
+1 | Gustavo | 8,5
+2 | fuck | 5
+3 | oi | 2
+
+Terminou a **TABELA**
