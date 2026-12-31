@@ -19,3 +19,8 @@ Lista numerada:
    1. subitem
 1. teste5
 
+Lista demarcada:
+
+*Teste
+*Teste2
+*teste3
