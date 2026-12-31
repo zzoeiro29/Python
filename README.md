@@ -61,3 +61,9 @@ Num | Nome | Nota
 3 | oi | 2
 
 Terminou a **TABELA**
+
+
+
+
+comando customizado: `if 1 > 0:`
+
