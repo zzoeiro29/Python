@@ -77,4 +77,6 @@ else:
 ```
 
 ex emojis: dois pontos e depois aparece o emoji
-🥇 🆎 ☣️
+🥇 🆎 ☣️ 
+
+
