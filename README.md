@@ -76,4 +76,4 @@ else:
   print("impar ne cara")
 ```
 
-Ola, pequeno gafanhoto :cv vozinha kkk
+Ola, pequeno gafanhoto 🇨🇻
