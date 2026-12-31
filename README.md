@@ -21,6 +21,6 @@ Lista numerada:
 
 Lista demarcada:
 
-*Teste
-*Teste2
-*teste3
+* Teste
+* Teste2
+* teste3
