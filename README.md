@@ -33,4 +33,5 @@ Lista de Tarefas:
 
 Se pusseres um x ele fica marcada
 
+gif : kkk
 <img width="256" height="256" alt="my-tenna-gif" src="https://github.com/user-attachments/assets/a0d50cd6-ef1a-4634-914e-6d7902d1327a" />
