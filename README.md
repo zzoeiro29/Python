@@ -76,4 +76,5 @@ else:
   print("impar ne cara")
 ```
 
-Ola, pequeno gafanhoto 🇨🇻
+ex emojis: dois pontos e depois aparece o emoji
+🥇 🆎 ☣️
