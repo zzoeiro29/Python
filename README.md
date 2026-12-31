@@ -24,3 +24,9 @@ Lista demarcada:
 * Teste
 * Teste2
 * teste3
+
+Lista de Tarefas:
+
+-[] Criar pagina principal
+-[] Criar pagina da loja
+-[] Finalizar a reuniao com o cliente
