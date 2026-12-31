@@ -1,2 +1,2 @@
 #Exercicios pikas
-Vai tomando
+**tamo aprendendo**, tamo *aprendendo**
