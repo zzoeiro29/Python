@@ -57,7 +57,7 @@ tabela de exemplo:
 Num | Nome | Nota
 ---|---|---
 1 | Gustavo | 8,5
-2 | fuck | 5
+2 | FAhh | 5
 3 | oi | 2
 
 Terminou a **TABELA**
