@@ -12,7 +12,7 @@ Da para misturar cobinaçoes:
 exemplo = _*misturar*_
 
 Lista numerada:
-1.teste
-1.teste2
-1.teste3
+1. teste
+1. teste2
+1. teste3
 
