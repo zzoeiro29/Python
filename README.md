@@ -1,2 +1,18 @@
-Exercicios pikas
-**tamo aprendendo**, tamo *aprendendo**
+Markdoms:
+
+- negrito = ** ou 2 underline (__)
+- italico = * ou 1 underline (_)
+- riscado = ~~
+- Titulos = nivel 1: #
+          = nivel 2: ##
+          etc
+- linha = --- ou ***
+
+Da para misturar cobinaçoes:
+exemplo = _*misturar*_
+
+Lista numerada:
+1.teste
+1.teste2
+1.teste3
+
