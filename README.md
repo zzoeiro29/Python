@@ -28,5 +28,5 @@ Lista demarcada:
 Lista de Tarefas:
 
 - [ ]  Criar pagina principal
-- [ ]  Criar pagina da loja
+- [x]  Criar pagina da loja
 - [ ]  Finalizar a reuniao com o cliente
