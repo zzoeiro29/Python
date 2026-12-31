@@ -69,7 +69,7 @@ comando customizado: `if 1 > 0:`
 
 Olha o meu programa ou nao:
 ```
-num =input("digite um valor")
+num = int(input("digite um valor"))
 if num %2 == 0:
   print("par")
 else:
