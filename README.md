@@ -1,4 +1,4 @@
-Markdoms:
+Markdowns:
 
 - negrito = ** ou 2 underline (__)
 - italico = * ou 1 underline (_)
@@ -15,4 +15,6 @@ Lista numerada:
 1. teste
 1. teste2
 1. teste3
+2. teste4
+   3. subitem
 
