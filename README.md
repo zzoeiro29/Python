@@ -30,3 +30,5 @@ Lista de Tarefas:
 - [ ]  Criar pagina principal
 - [x]  Criar pagina da loja
 - [ ]  Finalizar a reuniao com o cliente
+
+Se pusseres um x ele fica marcada
